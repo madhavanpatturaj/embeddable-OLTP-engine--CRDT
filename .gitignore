@@ -1,0 +1,33 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Rust
+/target/
+Cargo.lock
+
+# System / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Other build artifacts (from aml_engine)
+DLLs/
+Doc/
+include/
+Lib/
+Scripts/
+# Installers
+*.exe
+*.msi
+*.dmg
+
+# Node modules (if you don't need them)
+node_modules/
+package-lock.json
+
+node_modules/

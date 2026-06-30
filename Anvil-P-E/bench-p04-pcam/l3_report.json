@@ -1,0 +1,111 @@
+{
+  "config": {
+    "K": 16,
+    "N": 64,
+    "noise_levels": [
+      0.5,
+      0.7,
+      0.8
+    ],
+    "n_per_level": 250,
+    "n_aniso": 16,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "retrieval_full_at_delta": 0.08,
+    "anisotropy_full_at_factor": 5.0,
+    "dynamics_gate_fraction": 0.6
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "direct_classify_acc": 0.892,
+      "baseline_acc": 0.864,
+      "agent_acc": 0.924,
+      "delta": 0.06000000000000005,
+      "dynamics_adds_value": true,
+      "baseline_spread": 237.78345470006371,
+      "agent_spread": 277.5613025123713,
+      "spread_reduction": 0.8878204922056591,
+      "duration_s": 86.26
+    },
+    {
+      "seed": 101,
+      "direct_classify_acc": 0.8866666666666667,
+      "baseline_acc": 0.7906666666666666,
+      "agent_acc": 0.884,
+      "delta": 0.09333333333333338,
+      "dynamics_adds_value": false,
+      "baseline_spread": 57.740599711204204,
+      "agent_spread": 63.258129657823766,
+      "spread_reduction": 0.8998978573671009,
+      "duration_s": 86.05
+    },
+    {
+      "seed": 202,
+      "direct_classify_acc": 0.8773333333333333,
+      "baseline_acc": 0.37466666666666665,
+      "agent_acc": 0.8213333333333334,
+      "delta": 0.4466666666666667,
+      "dynamics_adds_value": false,
+      "baseline_spread": 39.88562254944474,
+      "agent_spread": 52.24525646719169,
+      "spread_reduction": 0.8031929053999328,
+      "duration_s": 93.63
+    },
+    {
+      "seed": 303,
+      "direct_classify_acc": 0.892,
+      "baseline_acc": 0.6213333333333333,
+      "agent_acc": 0.8746666666666667,
+      "delta": 0.2533333333333334,
+      "dynamics_adds_value": false,
+      "baseline_spread": 78.12061202747468,
+      "agent_spread": 88.89468570618513,
+      "spread_reduction": 0.8727106636432939,
+      "duration_s": 94.36
+    },
+    {
+      "seed": 404,
+      "direct_classify_acc": 0.8826666666666667,
+      "baseline_acc": 0.5693333333333334,
+      "agent_acc": 0.84,
+      "delta": 0.2706666666666666,
+      "dynamics_adds_value": false,
+      "baseline_spread": 73.52844294013055,
+      "agent_spread": 89.64302136516933,
+      "spread_reduction": 0.823676296037799,
+      "duration_s": 100.02
+    }
+  ],
+  "aggregated": {
+    "mean_delta": 0.22480000000000003,
+    "min_delta": 0.06000000000000005,
+    "mean_reduction": 0.8574596429307573,
+    "min_reduction": 0.8031929053999328,
+    "dynamics_gate_pass_rate": 0.2,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "n_seeds": 5
+  },
+  "score": {
+    "retrieval_pts": 70.0,
+    "anisotropy_pts": 0.0,
+    "code_quality_pts": "(manual, up to 10)",
+    "total_automated": 70.0,
+    "max_automated": 90.0,
+    "notes": [
+      "diagnostic: dynamics beat direct-classify on only 20% of seeds (informational, no penalty)",
+      "mean reduction <= 1.0 \u2014 precision is not improving the spread"
+    ]
+  }
+}
